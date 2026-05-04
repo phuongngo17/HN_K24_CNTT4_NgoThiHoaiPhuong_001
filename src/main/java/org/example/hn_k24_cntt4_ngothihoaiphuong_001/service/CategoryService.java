@@ -2,13 +2,12 @@ package org.example.hn_k24_cntt4_ngothihoaiphuong_001.service;
 
 import jakarta.transaction.Transactional;
 import lombok.RequiredArgsConstructor;
-import lombok.Setter;
 import org.example.hn_k24_cntt4_ngothihoaiphuong_001.model.Category;
 import org.example.hn_k24_cntt4_ngothihoaiphuong_001.repository.CategoryRepository;
+import org.springframework.stereotype.Service;
 
 import java.util.List;
-
-@Setter
+@Service
 @RequiredArgsConstructor
 public class CategoryService {
 
